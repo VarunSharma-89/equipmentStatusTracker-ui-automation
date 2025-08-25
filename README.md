@@ -1,0 +1,2 @@
+# equipmentStatusTracker-ui-automation
+Tenderd_Frontend_UI_Automation
